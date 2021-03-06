@@ -1,3 +1,1 @@
-Queues Page Mock-up:
-
-![Queues Page Mock-up](https://viewer.diagrams.net/?highlight=0000ff&edit=_blank&layers=1&nav=1&title=queues%20page.svg#Uhttps%3A%2F%2Fdrive.google.com%2Fuc%3Fid%3D1nS2HHl5dpbnCR2n8sBg3OeNSu1oTiZAt%26export%3Ddownload)
+[Queues Page Mock-up](https://drive.google.com/file/d/1nS2HHl5dpbnCR2n8sBg3OeNSu1oTiZAt/view?usp=sharing)
